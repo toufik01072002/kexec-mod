@@ -24,11 +24,11 @@ jobs:
 
       - name: Clone Eureka Kernel sources (Exynos7885 4.4.y)
         run: |
-          git clone --depth=1 https://github.com kernel_eureka
+          git clone --depth=1 https://github.com/kernel_eureka
 
       - name: Clone fabianishere/kexec-mod
         run: |
-          git clone --depth=1 https://github.com kexec-mod
+          git clone --depth=1 https://github.com/kexec-mod
 
       - name: Prepare Eureka Kernel & Module.symvers
         working-directory: kernel_eureka
